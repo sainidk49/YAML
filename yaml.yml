@@ -1,0 +1,51 @@
+version: 0.0.1
+type: "learning"
+
+default_address: &offce_address
+  street: "megnum global park"
+  sector: "sector-58"
+
+user_data:
+  id: 123
+  username: "dpksaini"
+  personal_info:
+    first_name: "deepak"
+    last_name: "saini"
+    age: 28
+    gender: "male"
+    marriad: false
+    have_money: ~ # -> null
+    time: 2025-10-15 11:36:20
+    contact:
+      email: "dpksaini49@gmail.com"
+      phone: 8077114966
+      address:
+        street: "jwala nagar"
+        city: "rmp"
+        state: "up"
+        pin_code: 244901
+        country: "india"
+
+  office_address: 
+    <<: *offce_address
+
+  other_info:
+    role: "frontend developer"
+    skills:
+      - "html"
+      - "js"
+      - "css"
+      - "react js"
+      - "react native"
+      - "node js"
+      - "etc"
+
+    hobbies: |
+      "reading"
+      "traveling"
+      "listning"
+
+    want: >
+      "reading"
+      "traveling"
+      "listning"
